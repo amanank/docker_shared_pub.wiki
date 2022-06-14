@@ -73,10 +73,11 @@
    docker compose up -d
    ```
 
-# Setup A1 Jewellers Container
+# Setup Laravel Container
+1. Click on the `fork` and create 
 1. Clone repository, Open `Git Bash` under `E:\a1_repo\` and run
    ```sh
-   git clone git@github.com:amanank/a1j_gold22.git a1j
+   git clone git@github.com:yourname/laravel_pub.git 
    ```
 1. Setup database:
    1. Open `phpMyAdmin` go to http://localhost:8080/   
@@ -93,7 +94,7 @@
    ```
 1. Setup `hosts`: edit `C:\Windows\System32\drivers\etc\hosts` and add
    ```
-   127.0.0.1 dev.a1j.com dev.a1jewellers.com
+   127.0.0.1 dev.example.com
    ```
 
 
