@@ -81,8 +81,7 @@
    ```
 1. Setup database:
    1. Open `phpMyAdmin` go to http://localhost:8080/   
-   1. Create Database: Go to Import and select file `C:\a1_repo\mysql\01-databases.sql` 
-   1. Load data: Go to `lv_gold22` database and Import and select file `C:\a1_repo\mysql\02-lv_gold22.sql.gz`
+   1. Create Database: Go to Import and select file `C:\a1_repo\laravel_pub\mysql\01-databases.sql` 
 1. Start container: In `Git Bash`
    ```sh
    # switch to correct directory
