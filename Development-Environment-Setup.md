@@ -51,7 +51,7 @@
 
 # Setup Shared Docker Containers
 1. Create `Project Root` folder e.g.
-   > `E:\a1_repo\`
+   > `C:\a1_repo\`
 1. Open `Git Bash`: Go to project root folder and open `Git Bash` from right click context menu
 1. Clone Shared Repo
    ```sh
@@ -64,7 +64,7 @@
    ```
 1. Create hard link using `PowerShell` run
    ```powershell
-   cd E:\a1_repo\docker_shared\
+   cd C:\a1_repo\docker_shared\
    New-Item -ItemType HardLink -Path "docker-compose.override.yml" -Target "override.dev.yml"
    ```
 1. Create shared containers, in `Git Bash` run:
@@ -75,14 +75,14 @@
 
 # Setup Laravel Container
 1. Click on the `fork` and create 
-1. Clone repository, Open `Git Bash` under `E:\a1_repo\` and run
+1. Clone repository, Open `Git Bash` under `C:\a1_repo\` and run
    ```sh
    git clone git@github.com:yourname/laravel_pub.git 
    ```
 1. Setup database:
    1. Open `phpMyAdmin` go to http://localhost:8080/   
-   1. Create Database: Go to Import and select file `E:\a1_repo\a1j\mysql\01-databases.sql` 
-   1. Load data: Go to `lv_gold22` database and Import and select file `E:\a1_repo\a1j\mysql\02-lv_gold22.sql.gz`
+   1. Create Database: Go to Import and select file `C:\a1_repo\mysql\01-databases.sql` 
+   1. Load data: Go to `lv_gold22` database and Import and select file `C:\a1_repo\mysql\02-lv_gold22.sql.gz`
 1. Start container: In `Git Bash`
    ```sh
    # switch to correct directory
