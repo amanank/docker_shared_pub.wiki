@@ -85,7 +85,7 @@
 1. Start container: In `Git Bash`
    ```sh
    # switch to correct directory
-   cd a1j
+   cd laravel_pub
    # fix file 
    dos2unix.exe entrypoint.sh
    # Start container
