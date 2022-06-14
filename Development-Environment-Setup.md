@@ -1,9 +1,4 @@
 # Software Install
-1. Install [WSL2](https://docs.microsoft.com/en-us/windows/wsl/install) and Ubuntu, in admin `PowerShell` run
-   ```powershell
-   wsl --install
-   wsl --install -d "Ubuntu-20.04"
-   ```
 1. **Install Git** [Download](https://git-scm.com/download/win)
    > `64-bit Git for Windows Setup.`
 1. **Install Docker Desktop** [Download](https://desktop.docker.com/win/main/amd64/Docker%20Desktop%20Installer.exe?utm_source=docker&utm_medium=webreferral&utm_campaign=dd-smartbutton&utm_location=module)
