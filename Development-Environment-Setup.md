@@ -67,7 +67,6 @@
    cd docker_shared
    docker compose up -d
    ```
-
 # Setup Laravel Container
 1. Click on the `fork` and create 
 1. Clone repository, Open `Git Bash` under `C:\a1_repo\` and run
@@ -92,6 +91,7 @@
    ```
    127.0.0.1 dev.example.com
    ```
+1. Go to `GitHub` -> `Code`and open `.env.example`file and click on `raw` then `ctrl+S` to and save file in `laravel_pub` folder and name it as `.env` and select `save as type` as `all files`
 
 
 
