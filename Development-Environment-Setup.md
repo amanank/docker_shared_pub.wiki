@@ -73,8 +73,14 @@
    ```sh
    git clone git@github.com:yourname/laravel_pub.git 
    ```
-1. Run `chmod +x entrypoint.sh`
-1. Run `dos2unix.exe entrypoint.sh`
+1. Then run  
+    ```
+    chmod +x entrypoint.sh
+    ````
+1. Then run 
+   ```
+   dos2unix.exe entrypoint.sh
+   ```
 1. Setup database:
    1. Open `phpMyAdmin` go to http://localhost:8080/   
    1. Create Database: Go to Import and select file `C:\a1_repo\laravel_pub\mysql\01-databases.sql` 
