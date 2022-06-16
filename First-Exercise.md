@@ -1,1 +1,1 @@
-First Exercise
+First Exercise(https://laravel.com/docs/5.1/quickstart#prepping-the-database)
