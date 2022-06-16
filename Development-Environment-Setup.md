@@ -52,6 +52,14 @@
    ```sh
    git clone git@github.com:amanank/docker_shared_pub.git docker_shared
    ```
+1.  Then Run this command in admin `PowerShell`
+   ```
+   wsl --set-default-version 2
+   ```
+1. Download Wsl2 Linux kernel
+   ```
+   https://wslstorestorage.blob.core.windows.net/wslblob/wsl_update_x64.msi
+   ```
 1. In Admin `PowerShell` Create docker network
    ```
    docker network create proxy
