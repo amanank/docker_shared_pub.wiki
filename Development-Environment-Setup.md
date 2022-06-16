@@ -50,7 +50,7 @@
 1. Open `Git Bash`: Go to project root folder and open `Git Bash` from right click context menu
 1. Clone Shared Repo
    ```sh
-   git clone git@github.com:amanank/docker_shared_pub.git docker_shared
+   git clone git@github.com:amanank/docker_shared_pub.git docker_shared_pub
    ```
 1.  Then Run this command in admin `PowerShell`
     ```
@@ -67,12 +67,12 @@
    ```
 1. Create hard link using `PowerShell` run
    ```powershell
-   cd C:\a1_repo\docker_shared\
+   cd C:\a1_repo\docker_shared_pub\
    New-Item -ItemType HardLink -Path "docker-compose.override.yml" -Target "override.dev.yml"
    ```
 1. Create shared containers, in `Git Bash` run:
    ```
-   cd docker_shared
+   cd docker_shared_pub
    docker compose up -d
    ```
 # Setup Laravel Container
