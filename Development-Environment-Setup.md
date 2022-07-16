@@ -81,13 +81,13 @@
    ```sh
    git clone git@github.com:yourname/laravel_pub.git 
    ```
-1. Then run  
+1. Then run  in git bash
     ```
+    cd laravel_pub
+
     chmod +x entrypoint.sh
-    ````
-1. Then run 
-   ```
-   dos2unix.exe entrypoint.sh
+
+    dos2unix.exe entrypoint.sh
    ```
 1. Setup database:
    1. Open `phpMyAdmin` go to http://localhost:8080/   
