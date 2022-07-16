@@ -76,6 +76,9 @@
    docker compose up -d
    ```
 # Setup Laravel Container
+   ```
+   https://github.com/amanank/laravel_pub
+   ```
 1. Click on the `fork` and create 
 1. Clone repository, Open `Git Bash` under `C:\a1_repo\` and run
    ```sh
