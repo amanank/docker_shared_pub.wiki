@@ -16,7 +16,7 @@
     ```sh
     cat ~/.ssh/github/id_rsa.pub
     ```
-1. Go to your GitHub account. From the drop-down menu in upper right corner select Your profile. Click on Edit profile button and then select SSH and GPG keys. Click on the New SSH Key button. Type some meningful for a Title and paste the content of ~/.ssh/github/id_rsa.pub in the field Key. Then click on the Add SSH Key button.
+1. Go to your GitHub account then go to settings then Click on `SSH and GPG keys`. Click on the New SSH Key button. Type some meningful for a Title and paste the content of ~/.ssh/github/id_rsa.pub in the field Key. Then click on the Add SSH Key button.
 1. Create the `~/.ssh/config` file, if it doesn't already exist:
     ```sh
     touch ~/.ssh/config
