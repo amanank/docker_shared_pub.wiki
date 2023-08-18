@@ -25,8 +25,6 @@
 1. Edit the config file and add the following entry for the new SSH key:
    ```
    vim ~/.ssh/config
-   :set paste
-   i
    ```
    Right click and paste:
    ```
@@ -36,7 +34,7 @@
         Port 443
    ```
    ```
-   Esc
+   to Esc
    :wq
    ```
 1. Test the setup. Use the following command:
