@@ -108,6 +108,12 @@
    ```
 1. Go to `GitHub` -> `Code`and open `.env.example`file and click on `raw` then `ctrl+S` to and save file in `laravel_pub` folder and name it as `.env` and select `save as type` as `all files`
 
+If give `can't provide a secure connection` error then run:
+```
+docker container restart nginx-proxy
+docker container logs -f nginx-proxy
+```
+
 
 
 # Trust Root SSL
